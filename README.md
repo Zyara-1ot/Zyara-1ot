@@ -7,7 +7,7 @@
 ---
 
 ##  About Me
-- confused
+- --
 
 ---
 
